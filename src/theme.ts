@@ -1,5 +1,5 @@
 /**
- * The look. One premium dark theme by default (the DMA / premium-dashboard-ui
+ * The look. One premium dark theme by default (the built-in `brand`
  * palette: dark slate + violet/cyan/emerald), with ANSI's 16 colors remapped onto
  * the brand ramp — so ANY colored CLI output comes out brand-matched automatically.
  */
